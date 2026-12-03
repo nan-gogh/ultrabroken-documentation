@@ -15,15 +15,20 @@ tags: ["culling", "zuggling"]
 
 ## Summary
 
-By giving us a way to uncull Link at a precise time in the pause screen, Cull Detachment and Swap Resync allow easy load zuggling of any equipment. This is particularly useful for zuggling Decayed and regular Master Swords, as well as zuggling weapons on version `1.1.2`.
+By giving us a way to uncull Link at a precise time in the pause screen, Cull Detachment and Swap Resync allow easy zuggling of any equipment. The pause buffer timing windows range from lenient to infinite, at the cost of some setup. This method is a convenient way to [zuggle Master Swords](uid:5RG), zuggle equipment and fusable items exclusive to minigames, and zuggle any weapon on version `1.1.2`.
 
-The zuggle can also degrade into an SLD on some pause buffer timings. This extends the success range of the timing window by one or two frames. In `1.2.0` and up, with the right kind of Cull Detachment setup, the SLD timing window extends forever, guaranteeing success.
+The zuggle can also degrade into an SLD on some pause buffer timings.
+
+!!!note "Zuggling without loading?"
+	The methods listed here complete the zuggle by loading a different file. While it's theoretically possible to complete it with a fail drop instead, as with most zuggle setups, this has not been fully explored yet.
 
 _Discovered by mulberry - July 11th, 2026_
 
-## Version differences
+## Cull Source Variants
 
-On version `1.2.0` and up, you need an SDC **parent** to also be in the culling area, in order to stop every successful attempt turning into an invizuggle. Leaving the SDC in there alongside it is required for zuggling out of the Prologue or minigames, and removes the limit on the timing window for SLD. Using portacull equipment is an ideal way of doing this.
+The cull source for Link is almost always an SDC stick, but what you put in the culling area depends on your goals and version. The SDC itself needs to be in the culling area if you want to zuggle out of the Prologue or minigames, and a Fuse Entangle parent also has to be there on version `1.2.0` or later. If you need to add both, you can full-fuse the SDC to some equipment instead.
+
+## General Method
 
 The exact steps will vary depending on the setup used, and SLD may limit which save files you can reload into, but the gist of every variant is this:
 
@@ -48,6 +53,7 @@ The exact steps will vary depending on the setup used, and SLD may limit which s
 Getting the zuggle is ideal, but the SLD transfer method exists as a backup approach. Which transfer method you end up using will vary depending on a number of factors:
 
 - Your game version
+- If you put the SDC stick (or just its parent) in the culling area
 - If you're zuggling a Decayed or regular Master Sword
 - How you time your final pause, relative to the target's **zuggle drop frame**
 

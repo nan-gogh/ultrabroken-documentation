@@ -55,15 +55,15 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
 
         Follow [the Cull Detachment Zuggle setup for zuggling the Prologue Master Sword](uid:056), but once you arrive in the Prologue at the start of a new game, don't pick anything up. Stop following that guide and return to these steps.
 
-        In the prologue, try not to pick up the weapon at Link's feet. This risks making the MNF droppable (which you **must not** do), or making the weapon type discovered (which makes a later step more risky).
+        In the prologue, try not to pick up the weapon at Link's feet. This risks making it possible to drop the Master Sword (which you **must not** do), or marking that weapon type as discovered (which makes a later step more risky).
 
-        If Link overload drops his Master Sword, either carefully pick it up and re-equip it, or reload the prologue autosave so that it connects properly.
+        If Link overload drops his Master Sword, either carefully pick it up and re-equip it, or reload the prologue autosave until it connects properly.
 
         1. Complete the Prologue map normally and proceed to the Room of Awakening
         1. Examine the Decayed Master Sword to pick it up
         1. Fill up the Weapons tab:
-            - (`1.1.0`–`1.1.2`) Pick up repeated copies of the weapon at Link's feet. Once the tab is full, swap to one of them
-            - (`1.2.0`+) Pick up one copy of the weapon at Link's feet. Unequip the DMS, pick up the drop zuggled weapon to equip it, then pick up more copies until the weapons tab is full
+            - (`1.0.0`–`1.1.2`) Pick up repeated copies of the weapon at Link's feet. Once the tab is full, swap to one of them
+            - (`1.2.0`+) Unequip the DMS, and repeatedly pick up the drop zuggled weapon at Link's feet until the weapons tab is full
         1. Pick up shield `S2`, and up to three more copies if you want more pause buffer leniency
         1. Pause, drop the equipped weapon, and swap to the DMS
         1. Unpause and wait for Link to cull
