@@ -1947,6 +1947,10 @@ li.task-list-item a, li.task-list a {
   border-collapse: separate;
 }
 
+.opt-explicit-blocks tr {
+  box-shadow: none !important;
+}
+
 .opt-explicit-blocks td {
   vertical-align: middle !important;
 }
@@ -1965,4 +1969,9 @@ li.task-list-item a, li.task-list a {
 
 .opt-explicit-blocks td.result-failure {
   background-color: #301010;
+}
+
+.opt-explicit-blocks div.md-typeset__table {
+  /* enforce no side padding, or interior padding will force horizontal scrolling on wider viewports */
+  padding: 0;
 }
