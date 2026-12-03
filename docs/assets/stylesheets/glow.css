@@ -1918,7 +1918,7 @@ li.task-list-item a, li.task-list a {
   color: var(--md-default-fg-color--light);
 }
 
-/* 
+/*
    TABLE TEXT WRAPPING
    Prevent unwanted soft-wraps in table cells. Explicit <br> tags still
    create line breaks. word-break: normal overrides Material's break-all
@@ -1935,4 +1935,34 @@ li.task-list-item a, li.task-list a {
 .md-typeset table th code {
   word-break: normal;
   overflow-wrap: normal;
+}
+
+/*
+  Table custom substyling: EXPLICIT BLOCKS
+  Add .explicit-blocks to a table wrapper class to add these stylings. Useful
+  for when you have several rowspans/colspans and need explicit visual bounds on the cells.
+*/
+.opt-explicit-blocks table {
+  border-spacing: 3pt;
+  border-collapse: separate;
+}
+
+.opt-explicit-blocks td {
+  vertical-align: middle !important;
+}
+
+.opt-explicit-blocks td[colspan] {
+  vertical-align: middle;
+}
+
+.opt-explicit-blocks td.result-success {
+  background-color: #113830;
+}
+
+.opt-explicit-blocks td.result-proceed {
+  background-color: #322c20;
+}
+
+.opt-explicit-blocks td.result-failure {
+  background-color: #301010;
 }

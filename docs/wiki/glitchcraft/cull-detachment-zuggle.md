@@ -53,10 +53,9 @@ Getting the zuggle is ideal, but the SLD transfer method exists as a backup appr
 
 The zuggle drop frame is the frame where the game has decided that the drop-queued target is allowed to drop off Link, but before the drop actually starts. This frame is usually the one that leads to successful SLD, but results can vary:
 
+<div class="opt-explicit-blocks">
 <table>
-	<thead>
-		<caption>Equipment transfer result</caption>
-	</thead>
+	<thead>Equipment transfer result</thead>
 	<tr>
 		<th rowspan="2">Game version, Target equipment</th>
 		<th colspan="4">Timing of final <kbd>+</kbd> press vs zuggle drop frame</th>
@@ -65,29 +64,30 @@ The zuggle drop frame is the frame where the game has decided that the drop-queu
 		<th>Before</th>
 		<th>Exactly on</th>
 		<th>1 frame after</th>
-		<th>2+ frames after
+		<th>2+ frames after</th>
 	</tr>
 	<tbody>
 		<tr><th><code>1.0.0</code>–<code>1.1.2</code> (Master Sword)</th>
-			<td rowspan="5">✅ Load Zuggle</td>
-			<td colspan="3">❌ Deleted</td>
+			<td rowspan="5" class="result-success">✅ Load Zuggle</td>
+			<td colspan="3" class="result-failure">❌ Deleted</td>
 		</tr>
 		<tr><th><code>1.0.0</code>–<code>1.1.1</code> (other)</th>
-			<td colspan="2">⚠️ SLD</td>
-			<td>❌ Deleted</td>
+			<td colspan="2" class="result-proceed">⚠️ SLD</td>
+			<td class="result-failure">❌ Deleted</td>
 		</tr>
 		<tr><th><code>1.1.2</code> (other)</th>
-			<td>⚠️ SLD</td>
-			<td colspan="2">❌ Deleted</td>
+			<td class="result-proceed">⚠️ SLD</td>
+			<td colspan="2" class="result-failure">❌ Deleted</td>
 		</tr>
 		<tr><th><code>1.2.0</code>+ (Master Sword)</th>
-			<td colspan="3">❌ Deleted</td>
+			<td colspan="3" class="result-failure">❌ Deleted</td>
 		</tr>
 		<tr><th><code>1.2.0</code>+ (other)</th>
-			<td colspan="3">⚠️ SLD (provided the SDC is also in the culling area)</td>
+			<td colspan="3" class="result-proceed">⚠️ SLD (provided the SDC is also in the culling area)</td>
 		</tr>
 	</tbody>
 </table>
+</div>
 
 The 'Master Sword' equipment subcategory applies if you are zuggling a regular or Decayed Master Sword. The additional steps needed to successfully unzuggle a Master Sword are documented in Master Sword Liberation.
 
