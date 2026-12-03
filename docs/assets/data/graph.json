@@ -2280,10 +2280,6 @@
     },
     {
       "source": "wiki/5RG/",
-      "target": "wiki/056/"
-    },
-    {
-      "source": "wiki/5RG/",
       "target": "wiki/A0R/"
     },
     {
@@ -2884,6 +2880,10 @@
     },
     {
       "source": "wiki/BKZ/",
+      "target": "wiki/K4F/"
+    },
+    {
+      "source": "wiki/BKZ/",
       "target": "wiki/M7L/"
     },
     {
@@ -3173,6 +3173,10 @@
     {
       "source": "wiki/ERN/",
       "target": "wiki/M7L/"
+    },
+    {
+      "source": "wiki/EY8/",
+      "target": "wiki/K4F/"
     },
     {
       "source": "wiki/EY8/",
@@ -3580,6 +3584,10 @@
     },
     {
       "source": "wiki/JAP/",
+      "target": "wiki/K4F/"
+    },
+    {
+      "source": "wiki/JAP/",
       "target": "wiki/M7L/"
     },
     {
@@ -3904,6 +3912,10 @@
     },
     {
       "source": "wiki/M00/",
+      "target": "wiki/K4F/"
+    },
+    {
+      "source": "wiki/M00/",
       "target": "wiki/M7L/"
     },
     {
@@ -4092,6 +4104,10 @@
     },
     {
       "source": "wiki/MW4/",
+      "target": "wiki/K4F/"
+    },
+    {
+      "source": "wiki/MW4/",
       "target": "wiki/MCM/"
     },
     {
@@ -4173,6 +4189,10 @@
     {
       "source": "wiki/NZB/",
       "target": "wiki/MCM/"
+    },
+    {
+      "source": "wiki/O04/",
+      "target": "wiki/K4F/"
     },
     {
       "source": "wiki/O64/",
@@ -4460,6 +4480,10 @@
     },
     {
       "source": "wiki/RID/",
+      "target": "wiki/K4F/"
+    },
+    {
+      "source": "wiki/RID/",
       "target": "wiki/M7L/"
     },
     {
@@ -4533,6 +4557,10 @@
     {
       "source": "wiki/SU2/",
       "target": "wiki/OUX/"
+    },
+    {
+      "source": "wiki/TC3/",
+      "target": "wiki/K4F/"
     },
     {
       "source": "wiki/TC3/",
