@@ -53,22 +53,24 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
     === "Decayed Master Sword"
         Using Cull Detachment is the easiest way to zuggle the Decayed Master Sword on version `1.1.2` and up. It will also work on older versions if the above methods aren't working for you.
 
-        Follow [the Cull Detachment Zuggle setup for zuggling the Prologue Master Sword](uid:056), but once you arrive in the Prologue at the start of a new game, don't pick anything up. Stop following that guide and return to these steps.
+        This method assumes your target save has already taken the Decayed Master Sword from the stump in the Room of Awakening, and you need to start a new game to re-obtain it. It uses the same DI equipment constellation as zuggling the MNF Master Sword, but with different preparation and slightly different execution.
 
-        In the prologue, try not to pick up the weapon at Link's feet. This risks making it possible to drop the Master Sword (which you **must not** do), or marking that weapon type as discovered (which makes a later step more risky).
-
-        If Link overload drops his Master Sword, either carefully pick it up and re-equip it, or reload the prologue autosave until it connects properly.
-
-        1. Complete the Prologue map normally and proceed to the Room of Awakening
-        1. Examine the Decayed Master Sword to pick it up
+        1. Manually save at Akkala Citadel Ruins
+        1. Start a new game, pick up the Decayed Master Sword as intended, and continue until you can enter one of the three starter shrines
+            - If playing on the Switch 2 Edition, you can do this in an alternate file if you prefer
+        1. Get an autosave inside a shrine
+        1. Follow [the Cull Detachment Zuggle setup for zuggling the Prologue Master Sword](uid:056) from obtaining the DI weapon/shield, until you're ready to return to the title screen
+        1. Reload the new game autosave (with or without returning to the title screen)
+        1. Ensure you have a weapon equipped (and if it's the Decayed Master Sword, that it didn't overload drop and get nuked from existence; pressing <kbd>Y</kbd> should **not** make Link look confused at his right hand) and at least one free weapon slot
         1. Fill up the Weapons tab:
             - (`1.0.0`–`1.1.2`) Pick up repeated copies of the weapon at Link's feet. Once the tab is full, swap to one of them
-            - (`1.2.0`+) Unequip the DMS, and repeatedly pick up the drop zuggled weapon at Link's feet until the weapons tab is full
+            - (`1.2.0`+) Pick up one copy, unequip your current weapon, then repeatedly pick up the drop zuggled weapon at Link's feet until the weapons tab is full
         1. Pick up shield `S2`, and up to three more copies if you want more pause buffer leniency
+            - Any equipment already picked up on GSI is equally useful for pause buffers
         1. Pause, drop the equipped weapon, and swap to the DMS
         1. Unpause and wait for Link to cull
         1. Swap to another weapon and unpause to complete the desync
-        1. Pause, drop 4 of your 5 unequipped weapon copies, drop all of your unequipped shields, then drop your equipped weapon and swap to the last remaining copied weapon
+        1. Pause, drop 4 of your 5 unequipped filler weapons, drop all of your unequipped shields, then drop your equipped weapon and swap to the last remaining filler weapon
         1. Pause buffer
             - You **must** pause before the buffer drops complete being processed
         1. Unequip and re-equip your shield to perform Cull Detachment and Swap Resync

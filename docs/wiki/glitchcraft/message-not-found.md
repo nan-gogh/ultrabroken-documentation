@@ -87,9 +87,6 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
 
     There are two separate variants: one for version `1.1.2`, and one for everything later than that.
 
-    !!!warn "Draft"
-        These writeups are a work-in-progress and have not been fully tested yet.
-
     #### Manual Save Preparation
     ---
     notoc: true
@@ -103,6 +100,9 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
         ---
         versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
         ---
+
+        !!!info
+            This setup also works on older versions, but the SLD timing window will be only one frame long. It's only worth considering if you already have Zuggle Overload set up.
 
         #### Requirements
         ---
@@ -140,7 +140,7 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
         1. Fuse Entangle a Hover Stone to `S1`:
             1. Equip any bow, any shield, and any unfused weapon
             1. Jump and pause near the peak of the jump
-            1. Swap to a different unfused shield **once** and unpause; it should drop to the ground
+            1. Swap to an unfused shield **once** and unpause; it should drop to the ground
             1. Fuse the dropped shield to your weapon
             1. Stand somewhere with a small height drop behind Link, to avoid the fuse target clipping into the ground
             1. Take out a Hover Stone and fuse it to your shield
@@ -161,13 +161,13 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
             1. Pause, unequip and re-equip your weapon, and unpause
             1. Drop the equipped weapon to release `W` (leave it zuggle dropped)
         1. Make an SDC stick:
-            1. Equip any bow, any shield, and any unfused weapon
+            1. Equip any bow, any weapon, and any unfused spear
             1. Jump and pause near the peak of the jump
-            1. Swap to a different unfused shield and unpause
-            1. Fuse the dropped shield to your weapon
-            1. Take out a Steering Stick and fuse it to your shield
-            1. Mount the Steering Stick and unequip your shield to SDC the Steering Stick
-        1. Take out a second Steering Stick `A` to unlock your ability wheel
+            1. Swap to an unfused spear and unpause
+            1. Fuse the dropped weapon to your shield
+            1. Take out two Steering Sticks and fuse one to your weapon
+            1. Mount the fused Steering Stick and unequip your weapon to SDC the Steering Stick
+        1. Mound the second Steering Stick (referred to as `A` from now on) to unlock your ability wheel
         1. Fuse the SDC stick to `S3` and drop `S3` outside the culling area
         1. Drop Zuggle `S2`:
             1. Equip any unfused weapon and any bow, and ensure you have no shield equipped, but at least one in the inventory
@@ -177,18 +177,20 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
                 - This will d-pad lock you
             1. Pick up `S2` to equip it as a Drop Smuggle, which will release your d-pad lock
             1. Jump and pause midair, and swap to an unfused shield
-            1. Fuse the dropped shield to your weapon, then put Link's back to a wall and drop the equipped shield
-                - It should fail drop, but remain attached to the weapon
+            1. Fuse the dropped shield to your weapon
         1. Take out an apple and fuse it to your shield
             - This fuse entangles it to `S2`, which the Fuse ability will now ignore
             - Put the fuse entangled apple off to one side
-        1. Place `A` in the culling area and confirm it can cull
+        1. Unequip your bow and grab `A` with Ultrahand
+        1. Place it in the culling area and confirm it can cull
         1. Delete `A`'s Recall history:
             1. Take out any material and glue it to the Steering Stick
             1. Recall the material and nudge Link forward slightly
             1. Pick up the material before the pair start moving
+            1. For more consistent results with the next step, cull and uncull `A` once more
         1. Fuse Entangle `A` to `S2` while cull storing it:
-            1. _(optional)_ Place a material in the culling area, but far enough away from `A` that Fuse is unlikely to target it; don't glue it to anything
+            1. _(optional)_ Place a small material in the culling area, but far enough away from `A` that Fuse is unlikely to target it; don't glue it to anything
+            1. Glue additional materials to anything else in the culling area that Fuse may incorrectly target
             1. Recall `A` and leave the culling area
             1. Find a position where you're outside the culling area margins (you can see if the material culls), but you can still reach `A` with Fuse
             1. Fuse `A` to your shield
@@ -197,16 +199,24 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
             1. Glue a small material, like an apple, onto the back of `A` (so that it's also in the culling area)
             1. Leave the culling area margins and confirm that the material culls, even though `A` itself won't
             1. Pick up the material. If it didn't cull, move `A` to one side, take out a new Steering Stick, and repeat the above steps with this as the new `A`
-        1. Unequip your shield, weapon, and bow
+        1. Fail drop your equipped shield and unequip it, then unequip your weapon
+        1. Pick up W and S1
         1. Move the Hover Stone against the wall, so it can support items in the culling area
         1. Place `A` on top of the Hover Stone so that it's in the culling area, but supported entirely by the Hover Stone
+            - It should also not be resting on any walls behind it
             - Don't glue the two together
-        1. Equip W
+        1. Fail-drop-swap S1 and keep the other shield equipped
         1. Glue `S3` to the base of `A`, ensuring it's in the culling area
-        1. Equip `W` and put Link's back to a wall
-        1. Pause, drop `W`, equip a different weapon, unpause
+        1. Drop `W` in the culling area margins, and leave them to confirm that the SDC shield (and Link) can cull
+            - Leave at a point **close** to `S3`, so that unculling with memories will actually work
+        1. Return to the culling area margins, drop W and your equipped shield
+            - Leave S1 zuggle dropped
+        1. Re-equip the dropped shield and a bow, nock an arrow with ZR, and overload pickup W
+        1. Unequip the equipped shield, equip S1, and drop it normally
+        1. Drop–swap–unequip your weapon and pick up `W` as a drop smuggle
         1. Start recalling the Hover Stone and immediately pause
-        1. Drop the equippd weapon and return to the title screen
+        1. _(optional)_ To minimise the chance of Link being overloaded in the next file, change one piece of armor, then unequip your bow
+        1. Drop the equipped weapon and return to the title screen
 
         #### Prologue
         ---
