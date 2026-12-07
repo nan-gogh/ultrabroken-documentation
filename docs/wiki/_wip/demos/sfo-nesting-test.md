@@ -18,18 +18,22 @@ By creating 600-700 dependencies via Fuse, the game will be overloaded and unabl
 
 _Discovered by mulberry; Optimizations by Aergyl, Jordan, MandelbrotChaylay, mulberry, Squidwest_
 
-## Addtional Information
-
-### Explanation ?
+### Technical Info ?
 ---
 notoc: true
 ---
 
-When the game needs to relate one actor to another, it creates a "dependency". This includes things like equipment<->user, fuse<->equipment, mountable<->rider, liftable<->lifter, and so on.
+When the game needs one actor to update later than another, it creates a "dependency", which enforces this order. This is used frequently when two objects need to interact outside of physics collisions, such as:
 
-Each actor stores all its own dependencies within its own array, with a maximum of 33 entries per actor (29 on `1.0.0`). If a dependency tries to be created, but one or both actors have a full array, the dependency will simply not form. This is the cause of Zuggle Overload and Fuse Overload, among others.
+- user->equipment
+- equipment->fuse
+- mountable->rider
+- liftable->lifter
+- And so on.
 
-However, the game also stores all current dependencies in a _global_ array with a maximum of 750 entries. If this array is filled, dependencies will _always_ fail to be created, even if there is room in the involved actors' own arrays. This is the mechanism Super Fuse Overload exploits.
+Each actor stores every dependency it's a part of, with a limit of 33 dependencies per actor (29 on `1.0.0`). If a dependency tries to be created, but one or both actors have a full array, the dependency will simply not form. This is the cause of Zuggle Overload and Fuse Overload, among others.
+
+However, the game itself also stores _all_ existing dependencies in a "global array" with a maximum of 750 entries. If this array is filled, dependencies will _always_ fail to be created, even if there is room in the involved actors' own arrays. This is the mechanism Super Fuse Overload exploits.
 
 ### Page Info ?
 ---
@@ -41,7 +45,7 @@ notoc: true
 This page categorizes SFO methods into 3 types:
 
 - "Local" methods are usually simpler and easier, but cannot be used for some cases (eg Zelda's Torch) because they will be destroyed on warp (including Panic Blood Moons), load, or excessive distance.
-- "Persistent" methods are usually more complex, but can be used for all cases due to being protected from unintentional destruction (but are still able to be destroyed on purpose).
+- "Persistent" methods will last through distance and loading screen, but can still be undone. are usually more complex, but can be used for all cases due to being protected from unintentional destruction (but are still able to be destroyed on purpose).
 - "Permanent" methods are local methods with all the components permanently culled. This balances usefulness and simplicity, at the cost of needing to close the game to be undone.
 
 #### Methodology ?
@@ -1259,7 +1263,7 @@ notoc: true
 
 ### Resources
 
-??? quote "Discord Resources"
+??? quote "Discord References"
 
     - [Original Discovery](https://discord.com/channels/1086729144307564648/1110956205624532993/1446913364268683395)
     - [Original Zelda's Torch Get](https://discord.com/channels/1086729144307564648/1110956205624532993/1447220634987003984)
@@ -1535,25 +1539,37 @@ new philosophy: This page, once ported to the live page, will contain only the "
 	- These methods will be destroyed by warping, loading a save, or traveling too far away. Thus, they cannot be used for some things, but are often faster than persistent methods.
 
 	=== "Batch->Normal DI" ####
+		---
+		versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
-		- Likely the fastest method on this page for versions `1.2.0+`. It's possible on earlier versions, but the need for an external culling source erases most or all of the benefits. The necessary adjustments are left as an exercise for the foolish reader.
+		- Likely the fastest method on this page for versions `1.2.0+`. It's also possible on earlier versions, but the need for an external culling source erases most or all of the benefits. The necessary adjustments are omitted for clarity.
 		- Technically this method is meant to call for torch culling. But an external culling source is not needed, and quite frankly barely helps.
 		- If you really want to make the batch DI faster, Slotted SDC Pyroculling is probably the best option.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload and a DI Ghost (`A1`) to create a batch of DI Ghost Weapons (`C`) that all share the same parent (`A3`)
 		2. Place all `C` in purgatory so that they can be "equipped" all at once via `A3`
 		3. Use `C` and a set of normal weapons (`D`) to create a set of DI Ghosts (`E`)
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload
 		- A DI Ghost Weapon (`A1`)
 		- A DI Ghost Shield (`B1`)
-		- A second DI Ghost weapon will simplify duplication
+		- A second DI Ghost weapon will greatly simplify duplication
 
 		##### Steps
+		---
+		notoc: true
+		---
 
 		=== "Condensed" ######
 
@@ -1608,21 +1624,33 @@ new philosophy: This page, once ported to the live page, will contain only the "
 			9. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "Overload CF" ####
+		---
+		versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
 		- The only method on this page that can be performed without significant preparation on `1.0.0-1.1.2`, and thus the fastest method on those versions as well.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload to to create a set of shields, each cold-fused to the same weapon
 		2. Cold Fuse a set of materials to every shield one-by-one
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload (9 on `1.0.0`)
 		- Some of each equipment type
 		- 25+ materials
 
 		##### Steps
+		---
+		notoc: true
+		---
 
 		1. Overload Drop a weapon (`A`) and fuse it to a shield (`B`)
 		2. Drop `B`, then duplicate 26 shields (`C1-C26`) using Overload (up to 20 of these may be dropped on the ground during this step, just be careful not to despawn `B`)
@@ -1643,11 +1671,17 @@ new philosophy: This page, once ported to the live page, will contain only the "
 	- Persistent methods stay active even through warping, loading saves, or traveling far away. This makes them the only way to perform certain things that SFO can achieve.
 
 	=== "Nested Batch DI" ####
+		---
+		versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
 		- The only persistent method on this page that can be reversed without closing the game.
-		- Technically performable on `1.0.0-1.1.2`, but the required adjustments mostly erase the upsides of the method.
+		- Like all 1.2.0+ methods on this page, this one is technically performable on `1.0.0-1.1.2`, but the required adjustments mostly erase the upsides of the method.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload and a DI Ghost (`A`) to create a batch of DI Ghost items (`D`) that all share the same parent (`C`)
 		2. Place all `D` in purgatory so that they can be "equipped" all at once via `C`
@@ -1655,6 +1689,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		4. Recall Lock any non-DI items used in the setup
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload
 		- A DI Ghost Weapon `A1`
@@ -1663,6 +1700,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		- Ideally, a bow and an arrow (to manipulate overload and check for SFO)
 		
 		##### Steps
+		---
+		notoc: true
+		---
 
 		=== "Condensed" ######
 	
@@ -1768,12 +1808,18 @@ new philosophy: This page, once ported to the live page, will contain only the "
 			14. To reverse SFO later, pick up and unequip each `F[n]` to delete 624 of the dependencies
 
 	=== "Batch->Normal DI->Detangle" ####
-	
+		---
+		versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
+
 		- Most likely the fastest persistent method on this page.
 		- Technically this method is meant to call for torch culling. But an external culling source is not needed on `1.2.0+`, and quite frankly barely helps.
 		- If you want to make the batch DI faster, or are on `1.0.0-1.1.2` (and thus need said external culling), Slotted SDC Pyroculling is probably the best option.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload and a DI Ghost (`A1`) to create a batch of DI Ghost Weapons (`C`) that all share the same parent (`A3`)
 		2. Place all `C` in purgatory so that they can be "equipped" all at once via `A3`
@@ -1782,6 +1828,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		5. Create & detangle another `E` to make up for the dependencies lost in step 4
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload
 		- A DI Ghost Weapon (`A1`)
@@ -1790,6 +1839,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		- At least 21 Hover Stones
 
 		##### Steps
+		---
+		notoc: true
+		---
 
 		=== "Condensed" ######
 
@@ -1850,10 +1902,17 @@ new philosophy: This page, once ported to the live page, will contain only the "
 			12. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "DI Break Detanglement" ####
+		---
+		versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
 		- More versatile than the preceding method, but typically slightly slower as well.
+		- Besides the change in fuse child, and in detanglement method, the two are identical.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload and a DI Ghost (`A1`) to create a batch of DI Ghosts (`C`) that all share the same parent (`A3`)
 		2. Place all `C` in purgatory so that they can be "equipped" all at once via `A3`
@@ -1862,6 +1921,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		5. Create & detangle a couple more `E` to make up for the dependencies lost in step 4
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload
 		- A DI Ghost Weapon (`A1`)
@@ -1870,6 +1932,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		- At least 21 "fragile fuses" (Must not be replacement actors(link it))
 
 		##### Steps
+		---
+		notoc: true
+		---
 
 		=== "Condensed" ######
 
@@ -1928,10 +1993,16 @@ new philosophy: This page, once ported to the live page, will contain only the "
 			12. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "Overload CF->Pcull" ####
+		---
+		versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
 		- I don't know if this method has any unique merit left now that culling has been unlocked on early patches? But it has historical strengths, so idk...
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use overload to to create a set of shields (`C`), each cold-fused to the same weapon (`B`), which itself is fused to a shield (`A`)
 		2. Cold Fuse a second set of shields (`D`) to every (`C`), one-by-one
@@ -1939,11 +2010,17 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		4. Ensure the culling tech does not unload
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- 13 Zuggle Overload (9 on `1.0.0`)
 		- Some kind of culling tech (Slotted SDC Pyroculling is used in the steps), with parent equipment `P`
 
 		##### Part 1: Creating the dependencies
+		---
+		notoc: true
+		---
 
 		1. Drop `P` so that Link culls whenever the game is paused
 		2. Overload Drop a weapon (`A1`) and fuse it to a shield (`B`)
@@ -1964,6 +2041,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		17. **Drop** `A`
 
 		##### Part 2: Permaculling the shields
+		---
+		notoc: true
+		---
 
 		1. [Drop Zuggle](uid:0YL) a shield. If `E` was prepared, it can be used.
 		2. Pick up one of `B`, `C[n]`, or `D[n]` and drop it. The pause culling will intervene and permacull the equipped shield
@@ -1972,23 +2052,35 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		9. To take this SFO through saves, additionally zuggle `P` to keep it around
 
 	=== "Pcull Only" ####
+		---
+		versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+		---
 
 		- Probably the simplest possible SFO in terms of structure.
 		- But due to the very large number of items, it is very laggy compared to the other methods on this page.
 
 		##### Gist ?
+		---
+		notoc: true
+		---
 
 		1. Use some kind of duplication to repeatedly duplicate fused equipment items
 		2. Use some kind of culling tech to permacull these duped items, preventing them from unloading
 		3. Ensure the culling tech does not unload
 
 		##### Requirements
+		---
+		notoc: true
+		---
 
 		- A way to Drop Zuggle (advised: Overload)
 		- A duplication method (advised: a DI Ghost)
 		- A way to cull Link (advised: Slotted SDC Pyroculling (Fused SDC Type), with parent equipment `P`)
 
 		##### Steps
+		---
+		notoc: true
+		---
 
 		1. Drop `P` so that Link culls whenever the game is paused
 		2. Drop Zuggle a shield. It is very highly advised that this be a fused DI Ghost, as it can then also be used as an extremely rapid duplication method
