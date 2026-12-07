@@ -6,7 +6,7 @@ versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", 
 credits: ["Zas", "mulberry"]
 date: "2023-11-06"
 description: "Allows you to zuggle the master sword or decayed master sword by desyncing it"
-aliases: ["master-sword-zuggling"]
+aliases: ["master-sword-zuggling", "zuggling the master sword", "master sword zuggle"]
 tags: ["zuggling", "desync", "weapon"]
 ---
 
@@ -58,10 +58,10 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
         1. Manually save at Akkala Citadel Ruins
         1. Start a new game, pick up the Decayed Master Sword as intended, and continue until you can enter one of the three starter shrines
             - If playing on the Switch 2 Edition, you can do this in an alternate file if you prefer
-        1. Get an autosave inside a shrine
-        1. Follow [the Cull Detachment Zuggle setup for zuggling the Prologue Master Sword](uid:056) from obtaining the DI weapon/shield, until you're ready to return to the title screen
+        1. Unequip everything and enter a shrine for an autosave
+        1. Follow the _Making DI Equipment_ and _Cull Detachment construction_ sections of [the Cull Detachment Zuggle setup for zuggling the Prologue Master Sword](uid:056)
         1. Reload the new game autosave (with or without returning to the title screen)
-        1. Ensure you have a weapon equipped (and if it's the Decayed Master Sword, that it didn't overload drop and get nuked from existence; pressing <kbd>Y</kbd> should **not** make Link look confused at his right hand) and at least one free weapon slot
+        1. Ensure you have a weapon equipped, and at least one free weapon slot
         1. Fill up the Weapons tab:
             - (`1.0.0`–`1.1.2`) Pick up repeated copies of the weapon at Link's feet. Once the tab is full, swap to one of them
             - (`1.2.0`+) Pick up one copy, unequip your current weapon, then repeatedly pick up the drop zuggled weapon at Link's feet until the weapons tab is full
