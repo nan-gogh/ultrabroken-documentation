@@ -26,7 +26,7 @@ Every WST method is ultimately just the following steps:
 - Optionally, unequip and re-equip to remove that desync
 
 !!! warning
-    Version `1.0.0` requires the donor equipment to be a zuggle drop.
+    Version `1.0.0` requires the donor equipment to be a zuggle drop, so this version will require you to always prepare the donor equipment on the ground before starting the execution.
 
 ## Credits
 
@@ -79,16 +79,15 @@ _Overload method: BigDUCCO, Vee.Might.Exist, Syb (date unknown)_
 
 === "Method 2 (Overload, all versions)" ###
     !!! info
-        This method also gives you a pre-WST copy of the target item, thanks to Equipment Mitosis.
+        This method also gives you a pre-WST copy of the target item.
 
     #### Requirements
     - You must be able to reach the zuggle overload threshold
 
     #### Setup
 
-    1. Prepare the donor item in the inventory
+    1. Prepare the donor item
     1. Overload drop the target item
-    1. Drop the donor item
     1. Pick up the target item to delete it from Link's hands
         - Drop the new (unequipped) inventory copy if that tab is now full
     1. Pick up the donor item to apply WST
@@ -100,7 +99,7 @@ _Overload method: BigDUCCO, Vee.Might.Exist, Syb (date unknown)_
 
     #### Setup
 
-    1. Prepare the donor item in the inventory, or dropped nearby
+    1. Prepare the donor item
     1. Fuse entangle the target item to a shield (if a weapon or bow) or weapon (if a shield or bow)
     1. Have both sides of the fuse entanglement equipped
     1. Pause, and destroy the fusion on (or unequip) the FE parent
@@ -128,9 +127,12 @@ _Overload method: BigDUCCO, Vee.Might.Exist, Syb (date unknown)_
 
     #### Setup
 
-    1. Prepare the donor item in the inventory
+    1. Prepare the donor item
+        - On version `1.0.0`, zuggle drop the donor and Fuse Entangle it to a zuggled shield
+        - On any other version, you can keep it in the inventory
     1. Sluggle the target item
     1. Warp somewhere
+        - On version `1.0.0`, this has to be somewhere nearby
     1. Drop and pick up the donor item
     1. Unequip and re-equip the target to resync your equipment
 
@@ -138,6 +140,10 @@ _Overload method: BigDUCCO, Vee.Might.Exist, Syb (date unknown)_
 
 - In 1.0.0, performing WST this way can allow you to delete the modifier completely.
 - Many of the non-collision methods are referred to as 'Unload WST', but every WST method does this kind of unloading.
+
+## See Also
+
+- Modifier Only Transfer
 
 ## Resources
 - Discord: original setup posts by BigDUCCO:
