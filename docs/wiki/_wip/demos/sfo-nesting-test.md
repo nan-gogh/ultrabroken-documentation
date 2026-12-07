@@ -3,7 +3,7 @@ title: "Super Fuse Overload"
 uid: "BW8"
 label: "SFO"
 versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
-credits: ["mulberry, Aergyl, Jordan, MandelbrotChaylay, Squidwest"]
+credits: ["mulberry", "Aergyl", "Jordan", "MandelbrotChaylay", Squidwest"]
 date: "2025-12-06"
 description: "By creating 600-700 Cold Fuse connections, the game can be prevented from forming any new dependencies. Mainly used to obtain Mineru's Arm and Zelda's Torch."
 aliases: ["super-fuse-overload"]
@@ -1536,9 +1536,9 @@ new philosophy: This page, once ported to the live page, will contain only the "
 
 	=== "Batch->Normal DI" ####
 
-		- Likely the fastest method on this page for versions `1.2.0+`.
-		- Technically this method is meant to call for torch culling. But I hate torch culling and I will die on this hill.
-		- If you want to make the batch DI faster, use Slotted SDC Pyroculling. There are no other good options, and don't let anyone tell you otherwise.
+		- Likely the fastest method on this page for versions `1.2.0+`. It's possible on earlier versions, but the need for an external culling source erases most or all of the benefits. The necessary adjustments are left as an exercise for the foolish reader.
+		- Technically this method is meant to call for torch culling. But an external culling source is not needed, and quite frankly barely helps.
+		- If you really want to make the batch DI faster, Slotted SDC Pyroculling is probably the best option.
 
 		##### Gist ?
 
@@ -1555,16 +1555,57 @@ new philosophy: This page, once ported to the live page, will contain only the "
 
 		##### Steps
 
-		1. `A1` and weapon `A2` make DI Ghost shield `A3`
-		2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
-		3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
-		4. Delete `B2` and `A2`, and fuse-over detangle `A3` from `A1`, then delete `A1`
-		5. Use standard means to create 2 more DI Ghost weapons `C31-C32` with `A3` as DI parent, and delete the normal parents
-		5. Throw purgatorize `C1-C32`
-		6. Zuggle Drop `A3` to attach `C1-C32`
-		7. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI random materials/equipment (`E1-E[n]`) until SFO occurs
-		8. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
-		9. Pick up and drop `A3` to undo its zuggle drop
+		=== "Condensed" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`
+			5. Throw purgatorize `C1-C30`
+			6. Zuggle Drop `A3` to attach `C1-C30`
+			7. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI random materials/equipment (`E1-E[n]`) until SFO occurs
+			8. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			9. Pick up and drop `A3` to undo its zuggle drop
+
+		=== "Verbose" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`:
+				1. Smuggle `A1` and equip `A2`
+				2. Fuse `A3` to `A2` and pause shortly after
+				3. Drop `A2`, equip and unequip another weapon, then unpause
+				4. Pick up and drop `A1` to undo its Zuggle Drop
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped:
+				1. Smuggle `B1`, then overload drop a shield and fuse it to a weapon
+				2. Fuse `B2` to that shield, then swap to another shield
+				3. Drop that other shield to drop `B1`, and don't pick `B1` back up
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`:
+				1. Place Link's back to a wall
+				2. Smuggle `A3`, equip `A2`, and overload pickup `B2`
+				3. Fuse a weapon `C1` to `B2` _twice_, and pause shortly after
+				4. Drop `A2`, equip and unequip another weapon, then unpause
+				5. `A2` will be returned to Link's hand automatically, so repeat steps 3c-3d until the target `C[n]` refuses to DI (it falls to the ground after the second fuse instead of being ghosted)
+				6. Do not drop-swap-unequip `A2`. Instead, pick up this last `C[n]` to safely delete it
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`:
+				1. Send `B2` and `A2` away on a rocket, checking with recall to see that they vanished when the rocket expired
+				2. Smuggle `A1` and equip a random weapon
+				3. Fuse something to that weapon and let it despawn
+				4. Drop that weapon, then pick up and drop `A1`
+			5. Throw purgatorize `C1-C32`:
+				1. Smuggle `C1`, then pick up `C2`
+				2. Throw `C2` to purgatorize `C1`, then unsheathe `C2` to return it to Link's hand
+				3. Repeat steps 5a-5b, smuggling each `C[n]` in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for `C30`)
+			6. Zuggle Drop `A3` to attach `C1-C32`:
+				1. Smuggle `A3`
+				2. Equip another shield, unpause (to let it become visibly equipped), and drop that shield
+				3. Don't pick `A3` back up
+			7. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI random materials/equipment (`E1-E[n]`) until SFO occurs:
+				1. Equip `D1`
+				2. Fuse `E1` to `D1` and pause shortly after
+				3. Drop `D1` and equip `D2`, then unpause
+				4. Fuse `E2` to `D2` and pause shortly after
+				5. Repeat 7c-7d, duping more weapons as needed, until the target `E[n]` falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.
+			8. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			9. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "Overload CF" ####
 
@@ -1727,18 +1768,18 @@ new philosophy: This page, once ported to the live page, will contain only the "
 			14. To reverse SFO later, pick up and unequip each `F[n]` to delete 624 of the dependencies
 
 	=== "Batch->Normal DI->Detangle" ####
-
+	
 		- Most likely the fastest persistent method on this page.
-		- Technically this method is meant to call for torch culling. But I hate torch culling and I will die on this hill.
-		- If you want to make the batch DI faster, use Slotted SDC Pyroculling. There are no other good options, and don't let anyone tell you otherwise.
+		- Technically this method is meant to call for torch culling. But an external culling source is not needed on `1.2.0+`, and quite frankly barely helps.
+		- If you want to make the batch DI faster, or are on `1.0.0-1.1.2` (and thus need said external culling), Slotted SDC Pyroculling is probably the best option.
 
 		##### Gist ?
 
 		1. Use overload and a DI Ghost (`A1`) to create a batch of DI Ghost Weapons (`C`) that all share the same parent (`A3`)
 		2. Place all `C` in purgatory so that they can be "equipped" all at once via `A3`
-		3. Use `C` and a set of normal weapons (`D`) to create DI Ghost Hover Stones (`E`) in Ihen-A
+		3. Use `C` and a set of normal weapons (`D`) to create DI Ghost Hover Stones (`E`) in Ihen-A Shrine
 		4. Throw each `D` to detangle each `E`, leaving only the dependencies between each `C` and each `E`
-		5. Create & detangle a couple more `E` to make up for the dependencies lost in step 4
+		5. Create & detangle another `E` to make up for the dependencies lost in step 4
 
 		##### Requirements
 
@@ -1750,17 +1791,63 @@ new philosophy: This page, once ported to the live page, will contain only the "
 
 		##### Steps
 
-		1. `A1` and weapon `A2` make DI Ghost shield `A3`
-		2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
-		3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
-		4. Delete `B2` and `A2`, and fuse-over detangle `A3` from `A1`
-		5. Throw purgatorize `C1-C30`
-		6. Zuggle Drop `A3` to attach `C1-C30`
-		7. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI Hover Stones (`E1-E[n]`) until SFO occurs
-		8. Throw each `D[n]` to detangle the hover stones
-		9. Repeat steps 7-8 with 1-2 more DIs to make up for these detangled dependencies
-		10. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
-		11. Pick up and drop `A3` to undo its zuggle drop
+		=== "Condensed" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`
+			5. Throw purgatorize `C1-C32`
+			6. If desired, `A1` and `A3` may at this point be zuggled and taken into Ihen-A Shrine (aka "Midair Perch"), where a limitless supply of Hover Stones is present
+			7. Zuggle Drop `A3` to attach `C1-C32`
+			8. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI Hover Stones (`E1-E[n]`) until SFO occurs
+			9. Throw each `D[n]` to detangle the Hover Stones
+			10. Repeat steps 7-8 with one more `D[n]` and `E[n]` to make up for the detangled dependencies
+			11. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			12. Pick up and drop `A3` to undo its zuggle drop
+
+		=== "Verbose" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`:
+				1. Smuggle `A1` and equip `A2`
+				2. Fuse `A3` to `A2` and pause shortly after
+				3. Drop `A2`, equip and unequip another weapon, then unpause
+				4. Pick up and drop `A1` to undo its Zuggle Drop
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped:
+				1. Smuggle `B1`, then overload drop a shield and fuse it to a weapon
+				2. Fuse `B2` to that shield, then swap to another shield
+				3. Drop that other shield to drop `B1`, and don't pick `B1` back up
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`:
+				1. Place Link's back to a wall
+				2. Smuggle `A3`, equip `A2`, and overload pickup `B2`
+				3. Fuse a weapon `C1` to `B2` _twice_, and pause shortly after
+				4. Drop `A2`, equip and unequip another weapon, then unpause
+				5. `A2` will be returned to Link's hand automatically, so repeat steps 3c-3d until the target `C[n]` refuses to DI (it falls to the ground after the second fuse instead of being ghosted)
+				6. Do not drop-swap-unequip `A2`. Instead, pick up this last `C[n]` to safely delete it
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`:
+				1. Send `B2` and `A2` away on a rocket, checking with recall to see that they vanished when the rocket expired
+				2. Smuggle `A1` and equip a random weapon
+				3. Fuse something to that weapon and let it despawn
+				4. Drop that weapon, then pick up and drop `A1`
+			5. Throw purgatorize `C1-C32`:
+				1. Smuggle `C1`, then pick up `C2`
+				2. Throw `C2` to purgatorize `C1`, then unsheathe `C2` to return it to Link's hand
+				3. Repeat steps 5a-5b, smuggling each `C[n]` in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for `C30`)
+			6. If desired, `A1` and `A3` may at this point be zuggled and taken into Ihen-A Shrine (aka "Midair Perch"), where a limitless supply of Hover Stones is present
+			7. Zuggle Drop `A3` to attach `C1-C32`:
+				1. Smuggle `A3`
+				2. Equip another shield, unpause (to let it become visibly equipped), and drop that shield
+				3. Don't pick `A3` back up
+			8. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI Hover Stones (`E1-E[n]`) until SFO occurs:
+				1. Equip `D1`
+				2. Fuse `E1` to `D1` and pause shortly after
+				3. Drop `D1` and equip `D2`, then unpause
+				4. Fuse `E2` to `D2` and pause shortly after
+				5. Repeat 7c-7d, duping more weapons as needed, until the target `E[n]` falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.
+			9. Throw each `D[n]` to detangle the Hover Stones
+			10. Repeat steps 7-8 with one more `D[n]` and `E[n]` to make up for the detangled dependencies
+			11. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			12. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "DI Break Detanglement" ####
 
@@ -1784,17 +1871,61 @@ new philosophy: This page, once ported to the live page, will contain only the "
 
 		##### Steps
 
-		1. `A1` and weapon `A2` make DI Ghost shield `A3`
-		2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
-		3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
-		4. Delete `B2` and `A2`, and fuse-over detangle `A3` from `A1`
-		5. Throw purgatorize `C1-C30`
-		6. Zuggle Drop `A3` to attach `C1-C30`
-		7. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI the fragile fuses (`E1-E[n]`) until SFO occurs
-		8. Throw each `D[n]` at bees or another enemy to break detangle the fuses
-		9. Repeat steps 7-8 with 1-2 more DIs to make up for the detangled dependencies
-		10. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
-		11. Pick up and drop `A3` to undo its zuggle drop
+		=== "Condensed" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`
+			5. Throw purgatorize `C1-C32`
+			7. Zuggle Drop `A3` to attach `C1-C32`
+			8. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI the fragile fuses (`E1-E[n]`) until SFO occurs
+			9. Throw each `D[n]` at bees or another enemy to Break Detangle the fuses
+			10. Repeat steps 7-8 with one more `D[n]` and `E[n]` to make up for the detangled dependencies
+			11. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			12. Pick up and drop `A3` to undo its zuggle drop
+
+		=== "Verbose" ######
+
+			1. `A1` and weapon `A2` make DI Ghost shield `A3`:
+				1. Smuggle `A1` and equip `A2`
+				2. Fuse `A3` to `A2` and pause shortly after
+				3. Drop `A2`, equip and unequip another weapon, then unpause
+				4. Pick up and drop `A1` to undo its Zuggle Drop
+			2. `B1` Overload FE shield `B2`; leave `B1` Zuggle Dropped:
+				1. Smuggle `B1`, then overload drop a shield and fuse it to a weapon
+				2. Fuse `B2` to that shield, then swap to another shield
+				3. Drop that other shield to drop `B1`, and don't pick `B1` back up
+			3. `A2`, `A3`, and `B2` Batch DI 30 weapons `C1-C30`:
+				1. Place Link's back to a wall
+				2. Smuggle `A3`, equip `A2`, and overload pickup `B2`
+				3. Fuse a weapon `C1` to `B2` _twice_, and pause shortly after
+				4. Drop `A2`, equip and unequip another weapon, then unpause
+				5. `A2` will be returned to Link's hand automatically, so repeat steps 3c-3d until the target `C[n]` refuses to DI (it falls to the ground after the second fuse instead of being ghosted)
+				6. Do not drop-swap-unequip `A2`. Instead, pick up this last `C[n]` to safely delete it
+			4. Distance despawn `B2` and `A2`, and fuse-over detangle `A3` from `A1`:
+				1. Send `B2` and `A2` away on a rocket, checking with recall to see that they vanished when the rocket expired
+				2. Smuggle `A1` and equip a random weapon
+				3. Fuse something to that weapon and let it despawn
+				4. Drop that weapon, then pick up and drop `A1`
+			5. Throw purgatorize `C1-C32`:
+				1. Smuggle `C1`, then pick up `C2`
+				2. Throw `C2` to purgatorize `C1`, then unsheathe `C2` to return it to Link's hand
+				3. Repeat steps 5a-5b, smuggling each `C[n]` in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for `C30`)
+			7. Zuggle Drop `A3` to attach `C1-C32`:
+				1. Smuggle `A3`
+				2. Equip another shield, unpause (to let it become visibly equipped), and drop that shield
+				3. Don't pick `A3` back up
+			8. Dupe weapons (`D1-D[n]`) off `A1` and use them to Ghost DI the fragile fuses (`E1-E[n]`) until SFO occurs:
+				1. Equip `D1`
+				2. Fuse `E1` to `D1` and pause shortly after
+				3. Drop `D1` and equip `D2`, then unpause
+				4. Fuse `E2` to `D2` and pause shortly after
+				5. Repeat 7c-7d, duping more weapons as needed, until the target `E[n]` falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.
+			9. Throw each `D[n]` at bees or another enemy to Break Detangle the fuses
+			10. Repeat steps 7-8 with one more `D[n]` and `E[n]` to make up for the detangled dependencies
+			11. Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash
+			12. Pick up and drop `A3` to undo its zuggle drop
 
 	=== "Overload CF->Pcull" ####
 
@@ -1810,7 +1941,7 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		##### Requirements
 
 		- 13 Zuggle Overload (9 on `1.0.0`)
-		- Slotted SDC Pyroculling (Fused SDC Type), with parent equipment `P`
+		- Some kind of culling tech (Slotted SDC Pyroculling is used in the steps), with parent equipment `P`
 
 		##### Part 1: Creating the dependencies
 
@@ -1837,13 +1968,13 @@ new philosophy: This page, once ported to the live page, will contain only the "
 		1. [Drop Zuggle](uid:0YL) a shield. If `E` was prepared, it can be used.
 		2. Pick up one of `B`, `C[n]`, or `D[n]` and drop it. The pause culling will intervene and permacull the equipped shield
 		3. Repeat steps 2 for _all_ `B`, `C[n]`, and `D[n]`, ultimately resulting in the entire setup being permaculled
-		4. Ensure it can be equipped, then pick up `P` to prevent it and its child dependencies from despawning
+		8. Make a dependency space (unequip or desync stuff until something can be correctly equipped via the D-Pad) and pick up `P` to prevent it and its child dependencies from despawning
+		9. To take this SFO through saves, additionally zuggle `P` to keep it around
 
 	=== "Pcull Only" ####
 
-		- Extremely simple, and possibly actually surprisingly fast?
-		- But due to the very large number of items, it is very laggy compared to the other methods on this page, which may well erase any quickness.
-		- So idk. I guess I need to try it, which I don't want to do right now. Check back.
+		- Probably the simplest possible SFO in terms of structure.
+		- But due to the very large number of items, it is very laggy compared to the other methods on this page.
 
 		##### Gist ?
 
@@ -1855,16 +1986,17 @@ new philosophy: This page, once ported to the live page, will contain only the "
 
 		- A way to Drop Zuggle (advised: Overload)
 		- A duplication method (advised: a DI Ghost)
-		- Slotted SDC Pyroculling (Fused SDC Type), with parent equipment `P`
-		- Other culling tech works, but will be _much_ slower and likely less consistent
+		- A way to cull Link (advised: Slotted SDC Pyroculling (Fused SDC Type), with parent equipment `P`)
 
 		##### Steps
 
 		1. Drop `P` so that Link culls whenever the game is paused
-		2. Drop Zuggle a weapon and shield. It is very highly advised that these be fused DI Ghosts, as they can then also be used as an extremely rapid duplication method
-		3. Duplicate fused weapons and shields until the pouch is full. If the Drop Zuggles are DI Ghosts, this is as simple as equipping a weapon and shield and spamming A
-		4. Equip a fused weapon and shield, then unpause the game (to sync the equips) and pause again while Link is unculled
-		5. Drop the weapon and shield and unpause. The pause culling will intervene and permacull both
-		6. Repeat steps 4-5 until the duped equipment is exhausted, then dupe more and continue
-		7. Eventually, Link will stop being able to sync the newly-equipped weapon and/or shield. SFO is done.
-		8. Make a dependency space (unequip stuff) and pick up `P` to prevent it and its child dependencies from despawning
+		2. Drop Zuggle a shield. It is very highly advised that this be a fused DI Ghost, as it can then also be used as an extremely rapid duplication method
+		3. Duplicate fused shields until the pouch is full. If the Drop Zuggles are DI Ghosts, this is as simple as equipping a shield and spamming A
+		4. Equip a fused shield, then unpause the game (to sync the equip) and pause again while Link is unculled
+		5. Drop the shield and unpause. The pause culling will intervene and permacull it
+		6. Repeat steps 4-5 until the duped shields are exhausted, then dupe more and continue
+		7. Eventually, Link will stop being able to sync the newly-equipped shield. SFO is done.
+		8. Make a dependency space (unequip or desync stuff until something can be equipped via the D-Pad) and pick up `P` to prevent it and its child dependencies from despawning
+		9. To take this SFO through saves, additionally zuggle `P` to keep it around
+
