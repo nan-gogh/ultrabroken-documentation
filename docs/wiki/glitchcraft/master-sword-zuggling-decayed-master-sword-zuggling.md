@@ -37,7 +37,7 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
     1. FE an object
     2. Feed the item that the object is fed to to a like like and also feed it a time bomb
     3. While the like like is preparing to eat it, pickup the FE'd object and face Link's back to a wall
-    4. equip MS/DMS
+    4. equip MS/!!DMS
     5. wait until link culls
     6. pause right when the time bomb in the like like explodes
     7. equip a different weapon
@@ -67,7 +67,7 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
             - (`1.2.0`+) Pick up one copy, unequip your current weapon, then repeatedly pick up the drop zuggled weapon at Link's feet until the weapons tab is full
         1. Pick up shield `S2`, and up to three more copies if you want more pause buffer leniency
             - Any equipment already picked up on GSI is equally useful for pause buffers
-        1. Pause, drop the equipped weapon, and swap to the DMS
+        1. Pause, drop the equipped weapon, and swap to the !!DMS
         1. Unpause and wait for Link to cull
         1. Swap to another weapon and unpause to complete the desync
         1. Pause, drop 4 of your 5 unequipped filler weapons, drop all of your unequipped shields, then drop your equipped weapon and swap to the last remaining filler weapon
@@ -80,7 +80,7 @@ _Cull Detachment Zuggle method discovered by mulberry - 11th July 2026_
         The Decayed Master Sword will be zuggled on Link when you load back in.
 
 ## Notes
-This can be combined with Master Sword Liberation to drop the dms/ms.
+This can be combined with Master Sword Liberation to drop the Master Sword in question.
 
 ## Resources
 - [Discord](https://discord.com/channels/1086729144307564648/1105598687167664239/1171061365667020821)

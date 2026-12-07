@@ -296,6 +296,7 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
         1. Equip `W1` and drop-swap-unequip with Link's back to a wall to smuggle it
         1. Equip `B1` and `B2` and Null FE `A1` to your weapon
         1. Unequip and re-equip weapon `B1`, unpause, then drop it to unsmggle `W1`
+        1. Remake `B1` and `B2` as a fuse entangle pair
         1. Glue `A1` upright to the top of the Hover Stone, on the edge
             - There's an attachment point where the standing part of the stick is completely over the Hover Stone, but the handle column peeks out over the edge; aim for that
         1. Equip `W1` and `S1`, then drop them both (this removes their zuggle drop status)
