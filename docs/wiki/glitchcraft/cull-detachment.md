@@ -6,7 +6,7 @@ label: "CD"
 versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", "1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
 credits: ["mulberry"]
 date: "2026-07-10"
-description: "Destroying an object glued to a physically-culled SDC instantly unculls Link, even without unpausing."
+description: "Destroying an object glued to a physically-culled SDC (or SDC parent) instantly unculls Link, even without unpausing."
 aliases: [""]
 tags: ["Culling"]
 ---
