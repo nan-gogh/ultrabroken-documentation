@@ -96,13 +96,10 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
         - You don't need to fight them. Stand somewhere high up where they can constantly see you but not reach you, and they'll eventually disappear and stay gone until the next blood moon
     1. Warp to Marakuguc Shrine, enter it, and manually save
 
-    === "Newer versions" ###
+    === "Anchor Culling method" ###
         ---
-        versions: ["1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
+        versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2", 1.2.0", "1.2.1", "1.3.0/1.4.0", "1.4.1", "1.4.2", "1.4.3", "Switch 2"]
         ---
-
-        !!!info
-            This setup also works on older versions, but the SLD timing window will be only one frame long. It's only worth considering if you already have Zuggle Overload set up.
 
         #### Requirements
         ---
@@ -113,13 +110,14 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
             - The steps will need more than this, but by that point, you'll have DI equipment for free dupes
         - 2+ Steering Sticks, 1+ Hover Stone
         - Ability to reach the Zuggle Overload threshold (e.g. 13 invizuggles)
+        - Ability to make Despawn Interrupted equipment (e.g. Mineru, drop–swap cull timing)
 
         #### Making DI Equipment
         ---
         notoc: true
         ---
 
-        1. Make a gen1 Despawn Interrupt weapon `W` by any method
+        1. Make a gen1 Despawn Interrupted weapon `W` by any method
             - This has to be _Eaten DI_; Void Dipping will not work for this
         1. Zuggle it, reload your manual save, and warp to Domizuin Shrine
         1. Make two DI Ghost shields `S1` and `S2`
@@ -241,12 +239,12 @@ Zuggling anything out of the Prologue map can be difficult, so this page will gu
         1. Reload into the manual save inside Marakuguc
 
 
-    === "Older versions" ###
+    === "Physical Culling method" ###
         ---
-        versions: ["1.1.2"]
+        versions: ["1.0.0", "1.1.0", "1.1.1", "1.1.2"]
         ---
 
-        This is the previous method with some adaptations for differences in version `1.1.2`:
+        This is similar to the previous method, but with some adaptations for differences in version `1.1.2`:
 
         - L-Cancel Fuse Entanglement allows us to skip setting up Zuggle Overload.
         - No smuggle culling allows use of a different Despawn Interrupted equipment chain.
