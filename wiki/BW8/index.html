@@ -89,7 +89,7 @@
     @media(max-width:76.25em){.ub-header-toggles{display:none!important}}
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Super Fuse Overload","url":"https://nan-gogh.github.io/ultrabroken-documentation/wiki/BW8/","mainEntityOfPage":{"@type":"WebPage","@id":"https://nan-gogh.github.io/ultrabroken-documentation/wiki/BW8/"},"publisher":{"@type":"Organization","name":"Ultrabroken Archives"},"description":"By creating 600-700 Cold Fuse connections, the game can be prevented from forming any new dependencies. Mainly used to obtain Mineru's Arm and Zelda's Torch.","author":{"@type":"Person","name":"mulberry, Aergyl, Jordan, MandelbrotChaylay, Squidwest"},"datePublished":"2025-12-06","keywords":"Equipment, Fuse, Overload, Mineru"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Super Fuse Overload","url":"https://nan-gogh.github.io/ultrabroken-documentation/wiki/BW8/","mainEntityOfPage":{"@type":"WebPage","@id":"https://nan-gogh.github.io/ultrabroken-documentation/wiki/BW8/"},"publisher":{"@type":"Organization","name":"Ultrabroken Archives"},"description":"By creating 600-700 Cold Fuse connections, the game can be prevented from forming any new dependencies. Mainly used to obtain Mineru's Arm and Zelda's Torch.","author":[{"@type":"Person","name":"mulberry"},{"@type":"Person","name":"Aergyl"},{"@type":"Person","name":"Jordan"},{"@type":"Person","name":"MandelbrotChaylay"},{"@type":"Person","name":"Squidwest\""}],"datePublished":"2025-12-06","keywords":"Equipment, Fuse, Overload, Mineru"}</script>
     <meta name="robots" content="noindex">
   </head>
   
@@ -1444,6 +1444,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condensed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Condensed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verbose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verbose
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
       </ul>
@@ -1565,7 +1593,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#condensed" class="md-nav__link">
+  <a href="#condensed_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Condensed
@@ -1587,7 +1615,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#verbose" class="md-nav__link">
+  <a href="#verbose_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Verbose
@@ -1650,6 +1678,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condensed_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Condensed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verbose_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verbose
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
       </ul>
@@ -1699,6 +1755,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condensed_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Condensed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verbose_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verbose
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -3322,9 +3406,9 @@
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="batch-normal-di">Batch-&gt;Normal DI</h4>
 <ul>
-<li>Likely the fastest method on this page for versions <code>1.2.0+</code>.</li>
-<li>Technically this method is meant to call for torch culling. But I hate torch culling and I will die on this hill.</li>
-<li>If you want to make the <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">batch DI</a> faster, use Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a>. There are no other good options, and don't let anyone tell you otherwise.</li>
+<li>Likely the fastest method on this page for versions <code>1.2.0+</code>. It's possible on earlier versions, but the need for an external culling source erases most or all of the benefits. The necessary adjustments are left as an exercise for the foolish reader.</li>
+<li>Technically this method is meant to call for torch culling. But an external culling source is not needed, and quite frankly barely helps.</li>
+<li>If you really want to make the <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">batch DI</a> faster, Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> is probably the best option.</li>
 </ul>
 <h5 class="collapse" id="gist">Gist</h5>
 <ol>
@@ -3340,18 +3424,80 @@
 <li>A second DI Ghost weapon will simplify duplication</li>
 </ul>
 <h5 id="steps_1">Steps</h5>
+<div data-ub-level="6" class="tabbed-set tabbed-alternate" data-tabs="14:2"><input checked="checked" id="__tabbed_14_1" name="__tabbed_14" type="radio" /><input id="__tabbed_14_2" name="__tabbed_14" type="radio" /><div class="tabbed-labels"><label for="__tabbed_14_1">Condensed</label><label for="__tabbed_14_2">Verbose</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="condensed">Condensed</h6>
 <ol>
 <li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code></li>
 <li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Dropped</li>
 <li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code></li>
-<li>Delete <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code>, then delete <code>A1</code></li>
-<li>Use standard means to create 2 more <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> Ghost weapons <code>C31-C32</code> with <code>A3</code> as DI parent, and delete the normal parents</li>
-<li>Throw purgatorize <code>C1-C32</code></li>
-<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code></li>
-<li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost DI random materials/equipment (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs</li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code></li>
+<li>Throw purgatorize <code>C1-C30</code></li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C30</code></li>
+<li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> random materials/equipment (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs</li>
 <li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
 <li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
 </ol>
+</div>
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="verbose">Verbose</h6>
+<ol>
+<li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code>:<ol>
+<li>Smuggle <code>A1</code> and equip <code>A2</code></li>
+<li>Fuse <code>A3</code> to <code>A2</code> and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li>Pick up and drop <code>A1</code> to undo its <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Drop</li>
+</ol>
+</li>
+<li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> Zuggle Dropped:<ol>
+<li>Smuggle <code>B1</code>, then overload drop a shield and fuse it to a weapon</li>
+<li>Fuse <code>B2</code> to that shield, then swap to another shield</li>
+<li>Drop that other shield to drop <code>B1</code>, and don't pick <code>B1</code> back up</li>
+</ol>
+</li>
+<li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code>:<ol>
+<li>Place Link's back to a wall</li>
+<li>Smuggle <code>A3</code>, equip <code>A2</code>, and overload pickup <code>B2</code></li>
+<li>Fuse a weapon <code>C1</code> to <code>B2</code> <em>twice</em>, and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li><code>A2</code> will be returned to Link's hand automatically, so repeat steps 3c-3d until the target <code>C[n]</code> refuses to <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> (it falls to the ground after the second fuse instead of being ghosted)</li>
+<li>Do not drop-swap-unequip <code>A2</code>. Instead, pick up this last <code>C[n]</code> to safely delete it</li>
+</ol>
+</li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code>:<ol>
+<li>Send <code>B2</code> and <code>A2</code> away on a rocket, checking with recall to see that they vanished when the rocket expired</li>
+<li>Smuggle <code>A1</code> and equip a random weapon</li>
+<li>Fuse something to that weapon and let it despawn</li>
+<li>Drop that weapon, then pick up and drop <code>A1</code></li>
+</ol>
+</li>
+<li>Throw purgatorize <code>C1-C32</code>:<ol>
+<li>Smuggle <code>C1</code>, then pick up <code>C2</code></li>
+<li>Throw <code>C2</code> to purgatorize <code>C1</code>, then unsheathe <code>C2</code> to return it to Link's hand</li>
+<li>Repeat steps 5a-5b, smuggling each <code>C[n]</code> in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for <code>C30</code>)</li>
+</ol>
+</li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code>:<ol>
+<li>Smuggle <code>A3</code></li>
+<li>Equip another shield, unpause (to let it become visibly equipped), and drop that shield</li>
+<li>Don't pick <code>A3</code> back up</li>
+</ol>
+</li>
+<li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost DI random materials/equipment (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs:<ol>
+<li>Equip <code>D1</code></li>
+<li>Fuse <code>E1</code> to <code>D1</code> and pause shortly after</li>
+<li>Drop <code>D1</code> and equip <code>D2</code>, then unpause</li>
+<li>Fuse <code>E2</code> to <code>D2</code> and pause shortly after</li>
+<li>Repeat 7c-7d, duping more weapons as needed, until the target <code>E[n]</code> falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.</li>
+</ol>
+</li>
+<li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
+<li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
+</ol>
+</div>
+</div>
+</div>
 </div>
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="overload-cf">Overload CF</h4>
@@ -3394,7 +3540,7 @@
 <ul>
 <li>Persistent methods stay active even through warping, loading saves, or traveling far away. This makes them the only way to perform certain things that <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> can achieve.</li>
 </ul>
-<div data-ub-level="4" class="tabbed-set tabbed-alternate" data-tabs="14:5"><input checked="checked" id="__tabbed_14_1" name="__tabbed_14" type="radio" /><input id="__tabbed_14_2" name="__tabbed_14" type="radio" /><input id="__tabbed_14_3" name="__tabbed_14" type="radio" /><input id="__tabbed_14_4" name="__tabbed_14" type="radio" /><input id="__tabbed_14_5" name="__tabbed_14" type="radio" /><div class="tabbed-labels"><label for="__tabbed_14_1">Nested Batch DI</label><label for="__tabbed_14_2">Batch-&gt;Normal DI-&gt;Detangle</label><label for="__tabbed_14_3">DI Break Detanglement</label><label for="__tabbed_14_4">Overload CF-&gt;Pcull</label><label for="__tabbed_14_5">Pcull Only</label></div>
+<div data-ub-level="4" class="tabbed-set tabbed-alternate" data-tabs="15:5"><input checked="checked" id="__tabbed_15_1" name="__tabbed_15" type="radio" /><input id="__tabbed_15_2" name="__tabbed_15" type="radio" /><input id="__tabbed_15_3" name="__tabbed_15" type="radio" /><input id="__tabbed_15_4" name="__tabbed_15" type="radio" /><input id="__tabbed_15_5" name="__tabbed_15" type="radio" /><div class="tabbed-labels"><label for="__tabbed_15_1">Nested Batch DI</label><label for="__tabbed_15_2">Batch-&gt;Normal DI-&gt;Detangle</label><label for="__tabbed_15_3">DI Break Detanglement</label><label for="__tabbed_15_4">Overload CF-&gt;Pcull</label><label for="__tabbed_15_5">Pcull Only</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="nested-batch-di">Nested Batch DI</h4>
@@ -3418,10 +3564,10 @@
 <li>Ideally, a bow and an arrow (to manipulate overload and check for <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a>)</li>
 </ul>
 <h5 id="steps_3">Steps</h5>
-<div data-ub-level="6" class="tabbed-set tabbed-alternate" data-tabs="15:3"><input checked="checked" id="__tabbed_15_1" name="__tabbed_15" type="radio" /><input id="__tabbed_15_2" name="__tabbed_15" type="radio" /><input id="__tabbed_15_3" name="__tabbed_15" type="radio" /><div class="tabbed-labels"><label for="__tabbed_15_1">Condensed</label><label for="__tabbed_15_2">Expanded</label><label for="__tabbed_15_3">Verbose</label></div>
+<div data-ub-level="6" class="tabbed-set tabbed-alternate" data-tabs="16:3"><input checked="checked" id="__tabbed_16_1" name="__tabbed_16" type="radio" /><input id="__tabbed_16_2" name="__tabbed_16" type="radio" /><input id="__tabbed_16_3" name="__tabbed_16" type="radio" /><div class="tabbed-labels"><label for="__tabbed_16_1">Condensed</label><label for="__tabbed_16_2">Expanded</label><label for="__tabbed_16_3">Verbose</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<h6 class="tab-toc-heading" id="condensed">Condensed</h6>
+<h6 class="tab-toc-heading" id="condensed_1">Condensed</h6>
 <ol>
 <li><code>A1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B</code> and Recall Lock it</li>
 <li><code>A2</code> and <code>B</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">Ghost DI</a> weapon <code>C</code></li>
@@ -3479,7 +3625,7 @@
 </ol>
 </div>
 <div class="tabbed-block">
-<h6 class="tab-toc-heading" id="verbose">Verbose</h6>
+<h6 class="tab-toc-heading" id="verbose_1">Verbose</h6>
 <ol>
 <li><code>A1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B</code> and Recall Lock it:<ol>
 <li>Smuggle <code>A1</code></li>
@@ -3560,16 +3706,16 @@
 <h4 class="tab-toc-heading" id="batch-normal-di-detangle">Batch-&gt;Normal DI-&gt;Detangle</h4>
 <ul>
 <li>Most likely the fastest persistent method on this page.</li>
-<li>Technically this method is meant to call for torch culling. But I hate torch culling and I will die on this hill.</li>
-<li>If you want to make the <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">batch DI</a> faster, use Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a>. There are no other good options, and don't let anyone tell you otherwise.</li>
+<li>Technically this method is meant to call for torch culling. But an external culling source is not needed on <code>1.2.0+</code>, and quite frankly barely helps.</li>
+<li>If you want to make the <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">batch DI</a> faster, or are on <code>1.0.0-1.1.2</code> (and thus need said external culling), Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> is probably the best option.</li>
 </ul>
 <h5 class="collapse" id="gist_3">Gist</h5>
 <ol>
 <li>Use overload and a <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> (<code>A1</code>) to create a batch of <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> Ghost Weapons (<code>C</code>) that all share the same parent (<code>A3</code>)</li>
 <li>Place all <code>C</code> in purgatory so that they can be "equipped" all at once via <code>A3</code></li>
-<li>Use <code>C</code> and a set of normal weapons (<code>D</code>) to create DI Ghost Hover Stones (<code>E</code>) in Ihen-A</li>
+<li>Use <code>C</code> and a set of normal weapons (<code>D</code>) to create DI Ghost Hover Stones (<code>E</code>) in Ihen-A Shrine</li>
 <li>Throw each <code>D</code> to detangle each <code>E</code>, leaving only the dependencies between each <code>C</code> and each <code>E</code></li>
-<li>Create &amp; detangle a couple more <code>E</code> to make up for the dependencies lost in step 4</li>
+<li>Create &amp; detangle another <code>E</code> to make up for the dependencies lost in step 4</li>
 </ol>
 <h5 id="requirements_17">Requirements</h5>
 <ul>
@@ -3580,19 +3726,86 @@
 <li>At least 21 Hover Stones</li>
 </ul>
 <h5 id="steps_4">Steps</h5>
+<div data-ub-level="6" class="tabbed-set tabbed-alternate" data-tabs="17:2"><input checked="checked" id="__tabbed_17_1" name="__tabbed_17" type="radio" /><input id="__tabbed_17_2" name="__tabbed_17" type="radio" /><div class="tabbed-labels"><label for="__tabbed_17_1">Condensed</label><label for="__tabbed_17_2">Verbose</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="condensed_2">Condensed</h6>
 <ol>
 <li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code></li>
 <li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Dropped</li>
 <li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code></li>
-<li>Delete <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code></li>
-<li>Throw purgatorize <code>C1-C30</code></li>
-<li>Zuggle Drop <code>A3</code> to attach <code>C1-C30</code></li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code></li>
+<li>Throw purgatorize <code>C1-C32</code></li>
+<li>If desired, <code>A1</code> and <code>A3</code> may at this point be zuggled and taken into Ihen-A Shrine (aka "Midair Perch"), where a limitless supply of Hover Stones is present</li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code></li>
 <li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> Hover Stones (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs</li>
-<li>Throw each <code>D[n]</code> to detangle the hover stones</li>
-<li>Repeat steps 7-8 with 1-2 more DIs to make up for these detangled dependencies</li>
+<li>Throw each <code>D[n]</code> to detangle the Hover Stones</li>
+<li>Repeat steps 7-8 with one more <code>D[n]</code> and <code>E[n]</code> to make up for the detangled dependencies</li>
 <li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
 <li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
 </ol>
+</div>
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="verbose_2">Verbose</h6>
+<ol>
+<li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code>:<ol>
+<li>Smuggle <code>A1</code> and equip <code>A2</code></li>
+<li>Fuse <code>A3</code> to <code>A2</code> and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li>Pick up and drop <code>A1</code> to undo its <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Drop</li>
+</ol>
+</li>
+<li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> Zuggle Dropped:<ol>
+<li>Smuggle <code>B1</code>, then overload drop a shield and fuse it to a weapon</li>
+<li>Fuse <code>B2</code> to that shield, then swap to another shield</li>
+<li>Drop that other shield to drop <code>B1</code>, and don't pick <code>B1</code> back up</li>
+</ol>
+</li>
+<li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code>:<ol>
+<li>Place Link's back to a wall</li>
+<li>Smuggle <code>A3</code>, equip <code>A2</code>, and overload pickup <code>B2</code></li>
+<li>Fuse a weapon <code>C1</code> to <code>B2</code> <em>twice</em>, and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li><code>A2</code> will be returned to Link's hand automatically, so repeat steps 3c-3d until the target <code>C[n]</code> refuses to <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> (it falls to the ground after the second fuse instead of being ghosted)</li>
+<li>Do not drop-swap-unequip <code>A2</code>. Instead, pick up this last <code>C[n]</code> to safely delete it</li>
+</ol>
+</li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code>:<ol>
+<li>Send <code>B2</code> and <code>A2</code> away on a rocket, checking with recall to see that they vanished when the rocket expired</li>
+<li>Smuggle <code>A1</code> and equip a random weapon</li>
+<li>Fuse something to that weapon and let it despawn</li>
+<li>Drop that weapon, then pick up and drop <code>A1</code></li>
+</ol>
+</li>
+<li>Throw purgatorize <code>C1-C32</code>:<ol>
+<li>Smuggle <code>C1</code>, then pick up <code>C2</code></li>
+<li>Throw <code>C2</code> to purgatorize <code>C1</code>, then unsheathe <code>C2</code> to return it to Link's hand</li>
+<li>Repeat steps 5a-5b, smuggling each <code>C[n]</code> in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for <code>C30</code>)</li>
+</ol>
+</li>
+<li>If desired, <code>A1</code> and <code>A3</code> may at this point be zuggled and taken into Ihen-A Shrine (aka "Midair Perch"), where a limitless supply of Hover Stones is present</li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code>:<ol>
+<li>Smuggle <code>A3</code></li>
+<li>Equip another shield, unpause (to let it become visibly equipped), and drop that shield</li>
+<li>Don't pick <code>A3</code> back up</li>
+</ol>
+</li>
+<li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost DI Hover Stones (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs:<ol>
+<li>Equip <code>D1</code></li>
+<li>Fuse <code>E1</code> to <code>D1</code> and pause shortly after</li>
+<li>Drop <code>D1</code> and equip <code>D2</code>, then unpause</li>
+<li>Fuse <code>E2</code> to <code>D2</code> and pause shortly after</li>
+<li>Repeat 7c-7d, duping more weapons as needed, until the target <code>E[n]</code> falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.</li>
+</ol>
+</li>
+<li>Throw each <code>D[n]</code> to detangle the Hover Stones</li>
+<li>Repeat steps 7-8 with one more <code>D[n]</code> and <code>E[n]</code> to make up for the detangled dependencies</li>
+<li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
+<li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
+</ol>
+</div>
+</div>
+</div>
 </div>
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="di-break-detanglement">DI Break Detanglement</h4>
@@ -3616,19 +3829,84 @@
 <li>At least 21 "fragile fuses" (Must not be replacement actors(link it))</li>
 </ul>
 <h5 id="steps_5">Steps</h5>
+<div data-ub-level="6" class="tabbed-set tabbed-alternate" data-tabs="18:2"><input checked="checked" id="__tabbed_18_1" name="__tabbed_18" type="radio" /><input id="__tabbed_18_2" name="__tabbed_18" type="radio" /><div class="tabbed-labels"><label for="__tabbed_18_1">Condensed</label><label for="__tabbed_18_2">Verbose</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="condensed_3">Condensed</h6>
 <ol>
 <li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code></li>
 <li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Dropped</li>
 <li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code></li>
-<li>Delete <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code></li>
-<li>Throw purgatorize <code>C1-C30</code></li>
-<li>Zuggle Drop <code>A3</code> to attach <code>C1-C30</code></li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code></li>
+<li>Throw purgatorize <code>C1-C32</code></li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code></li>
 <li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> the fragile fuses (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs</li>
-<li>Throw each <code>D[n]</code> at bees or another enemy to break detangle the fuses</li>
-<li>Repeat steps 7-8 with 1-2 more DIs to make up for the detangled dependencies</li>
+<li>Throw each <code>D[n]</code> at bees or another enemy to Break Detangle the fuses</li>
+<li>Repeat steps 7-8 with one more <code>D[n]</code> and <code>E[n]</code> to make up for the detangled dependencies</li>
 <li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
 <li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
 </ol>
+</div>
+<div class="tabbed-block">
+<h6 class="tab-toc-heading" id="verbose_3">Verbose</h6>
+<ol>
+<li><code>A1</code> and weapon <code>A2</code> make <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a> shield <code>A3</code>:<ol>
+<li>Smuggle <code>A1</code> and equip <code>A2</code></li>
+<li>Fuse <code>A3</code> to <code>A2</code> and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li>Pick up and drop <code>A1</code> to undo its <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">Zuggle</a> Drop</li>
+</ol>
+</li>
+<li><code>B1</code> Overload <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/K4F/" class="glitch-autolink" title="FE" target="_blank" rel="noopener noreferrer">FE</a> shield <code>B2</code>; leave <code>B1</code> Zuggle Dropped:<ol>
+<li>Smuggle <code>B1</code>, then overload drop a shield and fuse it to a weapon</li>
+<li>Fuse <code>B2</code> to that shield, then swap to another shield</li>
+<li>Drop that other shield to drop <code>B1</code>, and don't pick <code>B1</code> back up</li>
+</ol>
+</li>
+<li><code>A2</code>, <code>A3</code>, and <code>B2</code> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/PG3/" class="glitch-autolink" title="Batch Despawn Interrupt" target="_blank" rel="noopener noreferrer">Batch DI</a> 30 weapons <code>C1-C30</code>:<ol>
+<li>Place Link's back to a wall</li>
+<li>Smuggle <code>A3</code>, equip <code>A2</code>, and overload pickup <code>B2</code></li>
+<li>Fuse a weapon <code>C1</code> to <code>B2</code> <em>twice</em>, and pause shortly after</li>
+<li>Drop <code>A2</code>, equip and unequip another weapon, then unpause</li>
+<li><code>A2</code> will be returned to Link's hand automatically, so repeat steps 3c-3d until the target <code>C[n]</code> refuses to <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> (it falls to the ground after the second fuse instead of being ghosted)</li>
+<li>Do not drop-swap-unequip <code>A2</code>. Instead, pick up this last <code>C[n]</code> to safely delete it</li>
+</ol>
+</li>
+<li>Distance despawn <code>B2</code> and <code>A2</code>, and fuse-over detangle <code>A3</code> from <code>A1</code>:<ol>
+<li>Send <code>B2</code> and <code>A2</code> away on a rocket, checking with recall to see that they vanished when the rocket expired</li>
+<li>Smuggle <code>A1</code> and equip a random weapon</li>
+<li>Fuse something to that weapon and let it despawn</li>
+<li>Drop that weapon, then pick up and drop <code>A1</code></li>
+</ol>
+</li>
+<li>Throw purgatorize <code>C1-C32</code>:<ol>
+<li>Smuggle <code>C1</code>, then pick up <code>C2</code></li>
+<li>Throw <code>C2</code> to purgatorize <code>C1</code>, then unsheathe <code>C2</code> to return it to Link's hand</li>
+<li>Repeat steps 5a-5b, smuggling each <code>C[n]</code> in turn and throwing the next, until all 30 are in purgatory (equip and throw a random weapon for <code>C30</code>)</li>
+</ol>
+</li>
+<li>Zuggle Drop <code>A3</code> to attach <code>C1-C32</code>:<ol>
+<li>Smuggle <code>A3</code></li>
+<li>Equip another shield, unpause (to let it become visibly equipped), and drop that shield</li>
+<li>Don't pick <code>A3</code> back up</li>
+</ol>
+</li>
+<li>Dupe weapons (<code>D1-D[n]</code>) off <code>A1</code> and use them to Ghost DI the fragile fuses (<code>E1-E[n]</code>) until <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> occurs:<ol>
+<li>Equip <code>D1</code></li>
+<li>Fuse <code>E1</code> to <code>D1</code> and pause shortly after</li>
+<li>Drop <code>D1</code> and equip <code>D2</code>, then unpause</li>
+<li>Fuse <code>E2</code> to <code>D2</code> and pause shortly after</li>
+<li>Repeat 7c-7d, duping more weapons as needed, until the target <code>E[n]</code> falls through the ground instead of becoming fused. There will likely be other signs of SFO at the same time.</li>
+</ol>
+</li>
+<li>Throw each <code>D[n]</code> at bees or another enemy to Break Detangle the fuses</li>
+<li>Repeat steps 7-8 with one more <code>D[n]</code> and <code>E[n]</code> to make up for the detangled dependencies</li>
+<li>Equip one more weapon and fuse something to it, but let it fully despawn. This will clear any potential Reference FE connections, averting the possibility of a game crash</li>
+<li>Pick up and drop <code>A3</code> to undo its zuggle drop</li>
+</ol>
+</div>
+</div>
+</div>
 </div>
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="overload-cf-pcull">Overload CF-&gt;Pcull</h4>
@@ -3645,7 +3923,7 @@
 <h5 id="requirements_19">Requirements</h5>
 <ul>
 <li>13 <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/8QH/" class="glitch-autolink" title="Zuggle Overload" target="_blank" rel="noopener noreferrer">Zuggle Overload</a> (9 on <code>1.0.0</code>)</li>
-<li>Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> (Fused SDC Type), with parent equipment <code>P</code></li>
+<li>Some kind of culling tech (Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> is used in the steps), with parent equipment <code>P</code></li>
 </ul>
 <h5 id="part-1-creating-the-dependencies">Part 1: Creating the dependencies</h5>
 <ol>
@@ -3672,15 +3950,15 @@
 <li><a href="../0YL/">Drop Zuggle</a> a shield. If <code>E</code> was prepared, it can be used.</li>
 <li>Pick up one of <code>B</code>, <code>C[n]</code>, or <code>D[n]</code> and drop it. The pause culling will intervene and permacull the equipped shield</li>
 <li>Repeat steps 2 for <em>all</em> <code>B</code>, <code>C[n]</code>, and <code>D[n]</code>, ultimately resulting in the entire setup being permaculled</li>
-<li>Ensure it can be equipped, then pick up <code>P</code> to prevent it and its child dependencies from despawning</li>
+<li>Make a dependency space (unequip or desync stuff until something can be correctly equipped via the D-Pad) and pick up <code>P</code> to prevent it and its child dependencies from despawning</li>
+<li>To take this <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> through saves, additionally <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">zuggle</a> <code>P</code> to keep it around</li>
 </ol>
 </div>
 <div class="tabbed-block">
 <h4 class="tab-toc-heading" id="pcull-only">Pcull Only</h4>
 <ul>
-<li>Extremely simple, and possibly actually surprisingly fast?</li>
-<li>But due to the very large number of items, it is very laggy compared to the other methods on this page, which may well erase any quickness.</li>
-<li>So idk. I guess I need to try it, which I don't want to do right now. Check back.</li>
+<li>Probably the simplest possible <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> in terms of structure.</li>
+<li>But due to the very large number of items, it is very laggy compared to the other methods on this page.</li>
 </ul>
 <h5 class="collapse" id="gist_6">Gist</h5>
 <ol>
@@ -3692,19 +3970,19 @@
 <ul>
 <li>A way to <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9HN/" class="glitch-autolink" title="Drop Zuggle" target="_blank" rel="noopener noreferrer">Drop Zuggle</a> (advised: Overload)</li>
 <li>A duplication method (advised: a <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a>)</li>
-<li>Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> (Fused SDC Type), with parent equipment <code>P</code></li>
-<li>Other culling tech works, but will be <em>much</em> slower and likely less consistent</li>
+<li>A way to cull Link (advised: Slotted <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/L54/" class="glitch-autolink" title="SDC" target="_blank" rel="noopener noreferrer">SDC</a> <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9R8/" class="glitch-autolink" title="Pyroculling" target="_blank" rel="noopener noreferrer">Pyroculling</a> (Fused SDC Type), with parent equipment <code>P</code>)</li>
 </ul>
 <h5 id="steps_6">Steps</h5>
 <ol>
 <li>Drop <code>P</code> so that Link culls whenever the game is paused</li>
-<li><a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9HN/" class="glitch-autolink" title="Drop Zuggle" target="_blank" rel="noopener noreferrer">Drop Zuggle</a> a weapon and shield. It is very highly advised that these be fused <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> Ghosts, as they can then also be used as an extremely rapid duplication method</li>
-<li>Duplicate fused weapons and shields until the pouch is full. If the Drop Zuggles are DI Ghosts, this is as simple as equipping a weapon and shield and spamming A</li>
-<li>Equip a fused weapon and shield, then unpause the game (to sync the equips) and pause again while Link is unculled</li>
-<li>Drop the weapon and shield and unpause. The pause culling will intervene and permacull both</li>
-<li>Repeat steps 4-5 until the duped equipment is exhausted, then dupe more and continue</li>
-<li>Eventually, Link will stop being able to sync the newly-equipped weapon and/or shield. <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> is done.</li>
-<li>Make a dependency space (unequip stuff) and pick up <code>P</code> to prevent it and its child dependencies from despawning</li>
+<li><a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/9HN/" class="glitch-autolink" title="Drop Zuggle" target="_blank" rel="noopener noreferrer">Drop Zuggle</a> a shield. It is very highly advised that this be a fused <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/BEW/" class="glitch-autolink" title="Ghost Despawn Interrupt" target="_blank" rel="noopener noreferrer">DI Ghost</a>, as it can then also be used as an extremely rapid duplication method</li>
+<li>Duplicate fused shields until the pouch is full. If the Drop Zuggles are <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a> Ghosts, this is as simple as equipping a shield and spamming A</li>
+<li>Equip a fused shield, then unpause the game (to sync the equip) and pause again while Link is unculled</li>
+<li>Drop the shield and unpause. The pause culling will intervene and permacull it</li>
+<li>Repeat steps 4-5 until the duped shields are exhausted, then dupe more and continue</li>
+<li>Eventually, Link will stop being able to sync the newly-equipped shield. <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/TX4/" class="glitch-autolink" title="SFO" target="_blank" rel="noopener noreferrer">SFO</a> is done.</li>
+<li>Make a dependency space (unequip or desync stuff until something can be equipped via the D-Pad) and pick up <code>P</code> to prevent it and its child dependencies from despawning</li>
+<li>To take this SFO through saves, additionally <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MCM/" class="glitch-autolink" title="Zuggle" target="_blank" rel="noopener noreferrer">zuggle</a> <code>P</code> to keep it around</li>
 </ol>
 </div>
 </div>
