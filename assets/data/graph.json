@@ -3660,6 +3660,10 @@
     },
     {
       "source": "wiki/JMU/",
+      "target": "wiki/DUS/"
+    },
+    {
+      "source": "wiki/JMU/",
       "target": "wiki/IG2/"
     },
     {
@@ -3669,10 +3673,6 @@
     {
       "source": "wiki/JMU/",
       "target": "wiki/MCM/"
-    },
-    {
-      "source": "wiki/JMU/",
-      "target": "wiki/NZB/"
     },
     {
       "source": "wiki/JNU/",
