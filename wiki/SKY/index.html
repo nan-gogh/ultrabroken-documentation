@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/icons/ultrabroken_rune.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -63,7 +63,7 @@
     
       <link rel="stylesheet" href="../../assets/stylesheets/version-chart.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1175,7 +1175,7 @@
 <td>Drop Equip / Equipped Drop Smuggle</td>
 <td style="text-align: left;">Fail drop</td>
 <td>Equipment is reverted to normal</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">If the equipment is Despawn Interrupted, this only happens on version <code>1.0</code>. On all other versions, it drop smuggles instead (and stays equipped on <code>1.2.0</code>+).</td>
 </tr>
 <tr>
 <td>Drop Equip / Equipped Drop Smuggle</td>
@@ -1198,20 +1198,20 @@
 <tr>
 <td>Static Smuggle / Drop Smuggle</td>
 <td style="text-align: left;">Throw / Shock drop another</td>
-<td>Smuggle is sent to purgatory, new equip is a weak Drop Equip</td>
-<td style="text-align: left;">The purgatory equipment will have no collision and cannot be retrieved without an existing parent</td>
+<td>Smuggle is sent to purgatory</td>
+<td style="text-align: left;">The purgatory equipment will have no collision and cannot be retrieved without an existing parent. Additionally, on version <code>1.1.2</code> and below, the new equip is a weak Drop Equip.</td>
 </tr>
 <tr>
 <td>Ground Drop Smuggle</td>
 <td style="text-align: left;">Throw / Shock drop another</td>
 <td>New equip is a weak Drop Equip</td>
-<td style="text-align: left;">The Ground Drop Smuggle is <em>not</em> sent to purgatory</td>
+<td style="text-align: left;">The Ground Drop Smuggle is unsmuggled and <em>not</em> sent to purgatory</td>
 </tr>
 <tr>
 <td>Equipped Smuggle (any position)</td>
 <td style="text-align: left;">Swap equipment</td>
-<td>No change</td>
-<td style="text-align: left;">Smuggle is unequipped but otherwise preserved</td>
+<td>Smuggle is unequipped but otherwise preserved</td>
+<td style="text-align: left;">Unless you have any zuggles of that equipment kind, in which case the smuggle is deleted</td>
 </tr>
 <tr>
 <td>Equipped Smuggle (any position)</td>
@@ -1229,7 +1229,7 @@
 <td>Overload Equip</td>
 <td style="text-align: left;">Warm drop</td>
 <td>Ground Drop Smuggle</td>
-<td style="text-align: left;">Risk of D-Pad Lock without <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/LMB/" class="glitch-autolink" title="Portable Culling" target="_blank" rel="noopener noreferrer">portacull</a> or <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a></td>
+<td style="text-align: left;">Creates equip desync; risk of D-Pad Lock without portaculling or <a href="https://nan-gogh.github.io/ultrabroken-documentation/wiki/MG1/" class="glitch-autolink" title="DI" target="_blank" rel="noopener noreferrer">DI</a></td>
 </tr>
 <tr>
 <td>Ground Drop Smuggle</td>
@@ -1241,7 +1241,7 @@
 <td>Ground Drop Smuggle</td>
 <td style="text-align: left;">Warm drop another</td>
 <td>Ground Drop Equip</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Ground equipment is unsmuggled but otherwise unchanged</td>
 </tr>
 <tr>
 <td>Ground Drop Equip</td>
