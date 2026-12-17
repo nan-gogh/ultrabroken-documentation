@@ -1,5 +1,6 @@
----
+﻿---
 title: "Text Diving"
+uid: "EJR"
 description: "Any object with a transitive dependency on Link will move during dialog."
 credits: ["Aergyl"]
 draft: true
