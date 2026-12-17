@@ -41,18 +41,18 @@ There are many ways of transforming some equipment from one state to another, ba
 |Dynamic Zuggle|Warm drop / fail drop another|No change| |
 |Dynamic Smuggle/Zuggle|Throw / Shock drop another|All Dynamic Smuggles / Zuggles released| |
 |Drop Equip / Equipped Drop Smuggle|Warm drop|Equipment is sent to purgatory| |
-|Drop Equip / Equipped Drop Smuggle|Fail drop|Equipment is reverted to normal| |
+|Drop Equip / Equipped Drop Smuggle|Fail drop|Equipment is reverted to normal|If the equipment is Despawn Interrupted, this only happens on version `1.0`. On all other versions, it drop smuggles instead (and stays equipped on `1.2.0`+).|
 |Drop Equip / Equipped Drop Smuggle|Zuggle|Equipment is Drop Zuggled|This doesn't require a fail drop, so Zuggle Drop inputs also work|
 |Drop Smuggle|Warm drop / fail drop another|Smuggle becomes a Drop Zuggle||
 |Strong Drop Equip|Warp|Equips [statically](uid:S8I) on Link's back||
-|Static Smuggle / Drop Smuggle|Throw / Shock drop another|Smuggle is sent to purgatory, new equip is a weak Drop Equip|The purgatory equipment will have no collision and cannot be retrieved without an existing parent|
-|Ground Drop Smuggle|Throw / Shock drop another|New equip is a weak Drop Equip|The Ground Drop Smuggle is _not_ sent to purgatory|
-|Equipped Smuggle (any position)|Swap equipment|No change|Smuggle is unequipped but otherwise preserved|
+|Static Smuggle / Drop Smuggle|Throw / Shock drop another|Smuggle is sent to purgatory|The purgatory equipment will have no collision and cannot be retrieved without an existing parent. Additionally, on version `1.1.2` and below, the new equip is a weak Drop Equip.|
+|Ground Drop Smuggle|Throw / Shock drop another|New equip is a weak Drop Equip|The Ground Drop Smuggle is unsmuggled and _not_ sent to purgatory|
+|Equipped Smuggle (any position)|Swap equipment|Smuggle is unequipped but otherwise preserved|Unless you have any zuggles of that equipment kind, in which case the smuggle is deleted|
 |Equipped Smuggle (any position)|Unequip|Smuggled equipment is deleted| |
 |Smuggle (any position)|Warp|Equipment object is deleted|Doing this with an Equipped Drop Smuggle is a roundabout way to perform [WST](search:Weapon State Transfer)|
-|Overload Equip|Warm drop|Ground Drop Smuggle|Risk of D-Pad Lock without portacull or DI|
+|Overload Equip|Warm drop|Ground Drop Smuggle|Creates equip desync; risk of D-Pad Lock without portaculling or DI|
 |Ground Drop Smuggle|Equip it|Equipped Drop Smuggle||
-|Ground Drop Smuggle|Warm drop another|Ground Drop Equip||
+|Ground Drop Smuggle|Warm drop another|Ground Drop Equip|Ground equipment is unsmuggled but otherwise unchanged|
 |Ground Drop Equip|Equip it|Strong Drop Equip||
 |Invismuggle|Warm drop / Fail drop another|Invizuggle||
 
