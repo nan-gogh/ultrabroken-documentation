@@ -77,15 +77,22 @@ The above guide mentions to use an SDC stick full-fused to some equipment, which
 			<td>It's never possible to SLD an undroppable Master Sword</td>
 		</tr>
 		<tr>
-			<th>Any other equipment</th>
+			<th>All other equipment</th>
 			<td>All</td>
 			<!-- Load Zuggle -->
 			<td class="result-proceed" colspan="2">⚠️ SLD</td>
 			<td>If nothing else unculls Link, the SLD window lasts forever</td>
 		</tr>
-		<tr><th rowspan="3">SDC only<br/>(physical culling)</th>
-			<th>All equipment</th>
-			<td><code>1.2.0</code>+</td>
+		<tr><th rowspan="4">SDC only<br/>(physical culling)</th>
+			<th>Regular/Decayed Master Sword</th>
+			<td rowspan="2"><code>1.2.0</code>+</td>
+			<td class="result-failure">❌ Always invizuggles</td>
+			<td class="result-failure" colspan="2">❌ Deleted</td>
+			<td/>
+		</tr>
+		<tr>
+			<th>All other equipment</th>
+			<!-- version -->
 			<td class="result-failure">❌ Always invizuggles</td>
 			<td class="result-proceed">⚠️ SLD</td>
 			<td class="result-failure">❌ Deleted</td>
@@ -97,7 +104,7 @@ The above guide mentions to use an SDC stick full-fused to some equipment, which
 			<td class="result-failure" colspan="2">❌ Deleted</td>
 			<td/>
 		</tr>
-		<tr><th>Any other equipment</th>
+		<tr><th>All other equipment</th>
 			<!-- old world ver -->
 			<td class="result-proceed" colspan="2">⚠️ SLD</td>
 			<td/>
@@ -109,7 +116,7 @@ The above guide mentions to use an SDC stick full-fused to some equipment, which
 			<td class="result-failure" colspan="2">❌ Deleted</td>
 			<td rowspan="3">Intangible-only culling is unusable from the Prologue, minigames, boss fights, and anywhere else that prevents you leaving</td>
 		</tr>
-		<tr><th rowspan="2">Any other equipment</th>
+		<tr><th rowspan="2">All other equipment</th>
 			<td><code>1.2.0</code>+</td>
 			<!-- Load Zuggle -->
 			<td class="result-proceed">⚠️ SLD</td>
